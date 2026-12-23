@@ -1,7 +1,7 @@
 // Здесь можно поменять версию, ссылки и фоновую фотографию главного блока.
 window.RPESHKA_CONFIG = {
-  version: "1.0.9",
-  installer: "https://github.com/ceonumberninegta6/rpeshka-launcher/releases/download/v1.0.9/rpeshka-launcher-Setup-1.0.9.exe",
+  version: "1.1.0",
+  installer: "https://github.com/ceonumberninegta6/rpeshka-launcher/releases/download/v1.1.0/rpeshka-launcher-Setup-1.1.0.exe",
   installerType: "direct",
   discord: "https://discord.gg/dkrWRCcr4Z",
   telegram: "https://t.me/rpeshkaaa",
